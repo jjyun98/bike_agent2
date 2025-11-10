@@ -1,5 +1,20 @@
-# Python
-__pycache__/
+===============================================
+
+.gitignore for Python / Machine Learning Project
+
+===============================================
+
+1. DATA AND OUTPUT FILES (용량 문제로 전체 제외)
+
+'data/' 폴더 전체와 그 안의 모든 내용(raw, processed, cache 등)을 제외합니다.
+
+data/
+outputs/
+logs/
+
+2. PYTHON COMPILE AND BYTECODE
+
+pycache/
 *.py[cod]
 *$py.class
 *.so
@@ -20,45 +35,39 @@ wheels/
 .installed.cfg
 *.egg
 
-# Jupyter Notebook
-.ipynb_checkpoints
-*/.ipynb_checkpoints/*
+3. VIRTUAL ENVIRONMENT (가상 환경 폴더)
 
-# Virtual Environment
 venv/
 env/
 ENV/
 .venv
 
-# IDE
+4. JUPYTER NOTEBOOK (자동 생성 체크포인트)
+
+.ipynb_checkpoints
+/.ipynb_checkpoints/
+
+5. ENVIRONMENT VARIABLES (API 키 등 민감 정보)
+
+.env
+.env.local
+.DS_Store
+
+6. IDE AND EDITOR FILES (IDE/에디터 설정 파일)
+
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
-.DS_Store
 
-# Data files (선택적으로 필요시 조정)
-# data/raw/*.csv
-# data/processed/*.csv
+7. OPERATING SYSTEM (OS) FILES
 
-# Output files (너무 크면 무시)
-# outputs/figures/*.png
-# outputs/reports/*.pdf
-
-# Logs
-*.log
-
-# OS
 .DS_Store
 Thumbs.db
 
-# Temporary files
+8. TEMPORARY FILES
+
 *.tmp
 *.temp
-
-# Environment variables
-.env
-.env.local
-
-data/
+data/cache/
