@@ -1,0 +1,24 @@
+# 따릉이 데이터 분석 프로젝트 - 필수 라이브러리
+
+# 데이터 처리
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 시각화
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Jupyter 환경
+jupyter>=1.0.0
+notebook>=6.5.0
+ipykernel>=6.22.0
+
+# 유틸리티
+openpyxl>=3.1.0  # Excel 파일 읽기/쓰기
+xlrd>=2.0.0      # 구버전 Excel 지원
+requests>=2.31.0  # API 요청
+python-dotenv>=1.0.0  # 환경 변수 관리
+
+# 선택적 라이브러리 (고급 분석용)
+scikit-learn>=1.2.0  # 머신러닝 (예측 모델용)
+statsmodels>=0.14.0  # 통계 분석
